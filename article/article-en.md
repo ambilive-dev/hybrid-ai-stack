@@ -271,6 +271,17 @@ set `keep_models_loaded: true` — the model will stay in VRAM and will not be r
 each next picture (each next one faster), but will occupy ~5 GB constantly. For one
 picture — not needed.
 
+### A prompt to reproduce the stack
+
+This whole stack was assembled by an agent — and we made it so that the same hybrid can
+be reproduced on your own machine with a single prompt. In the public repository
+[`github.com/ambilive-dev/hybrid-ai-stack`](https://github.com/ambilive-dev/hybrid-ai-stack)
+there is a `PROMPT.md`: paste it into OpenCode or any agent with shell access — and it
+assembles the stack under the same rules: VRAM budget, Hex off/on around generations,
+the ban on touching :8080, the directive about the live graphical session, the `.venv`
+preflight, idempotent scripts and honest measurements. The article itself lives there in
+three languages, with the illustrations.
+
 ## Measurements: image generation
 
 Now — the promised measurements. Conditions are honest: Basalt is awake (the session

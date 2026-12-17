@@ -278,6 +278,17 @@ Y otra sutileza sobre series: si generas **en serie**, tiene sentido poner
 siguiente imagen (cada siguiente más rápida), pero ocupará ~5 GB constantemente. Para una
 imagen — no hace falta.
 
+### Un prompt para reproducir el stack
+
+Todo este stack fue ensamblado por un agente — y hemos hecho que el mismo híbrido pueda
+reproducirse en tu propia máquina con un solo prompt. En el repositorio público
+[`github.com/ambilive-dev/hybrid-ai-stack`](https://github.com/ambilive-dev/hybrid-ai-stack)
+hay un `PROMPT.md`: pégalo en OpenCode o en cualquier agente con acceso a shell — y
+ensamblará el stack bajo las mismas reglas: presupuesto de VRAM, Hex off/on alrededor de
+las generaciones, la prohibición de tocar :8080, la directiva sobre la sesión gráfica
+viva, el preflight de `.venv`, scripts idempotentes y mediciones honestas. El artículo
+mismo vive allí en tres idiomas, con las ilustraciones.
+
 ## Mediciones: generación de imágenes
 
 Ahora — las mediciones prometidas. Las condiciones son honestas: Basalt despierto (la
