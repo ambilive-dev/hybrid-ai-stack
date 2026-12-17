@@ -9,8 +9,8 @@ This repository is the public companion of the article on ambilive.ru: an honest
 about building the hybrid — including the mistakes (the agent crashed the live graphical
 session), the VRAM budget, the management scripts and the final measurements.
 
-![Cover: RTX 5090 in a dark case — a turquoise neural brain of the language model and an
-amber pixel brush of the generator live on one card](article/images/hybrid-cover.jpg)
+![Animated cover: RTX 5090 in a dark case — a turquoise neural brain of the language model and an
+amber pixel brush of the generator live on one card, with falling snow and a drifting 2027](article/images/hybrid-cover.gif)
 
 ## What is inside
 
